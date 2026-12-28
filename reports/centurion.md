@@ -57,7 +57,17 @@ MT5 recorded **15 target hits in 24 runs (62.5%)**. The median time among hits w
   <img src="../assets/centurion-mt5.png" width="100%" alt="Ending balances for 24 MT5 tests. The tester recorded 15 target hits. The other 9 runs had a median ending balance of N$16.14.">
 </picture>
 
-The five runs starting from December 2025 onward all missed. This is a shorter, more recent sample with different start dates and no extra cost, so its hit rate is not directly comparable with the offline results.
+This is a shorter, more recent sample with different start dates and no extra cost, so its hit rate is not directly comparable with the offline results.
+
+## The weak stretch in early 2026
+
+The five MT5 runs starting from December 2025 onward all missed. The offline simulation missed on the same five dates. Across 22 weekly offline starts from 21 December 2025, **7 doubled (32%)**, compared with 78% earlier in the same data period.
+
+Spreads were no higher than before. The two FX strategies lost money on average during this stretch, while the index strategies stayed positive. Similar stretches appear earlier in the history: about 7% of 20-start windows had seven or fewer hits. In a separate offline period from July to December 2026, 8 of 15 starts doubled.
+
+## How sensitive it was to execution
+
+I reran eight 2026 starts on recorded tick data with a 200 ms delay on each order. All eight ended the same way as on one-minute bars: seven hits and one miss. One hit took about six days longer. I chose most of these starts from dates that had succeeded offline, so this sample tests execution only.
 
 Sources · MT5 Strategy Tester run summaries and C++ simulation results by start date, initial balance and cost. [Read the methodology](../METHODOLOGY.md).
 

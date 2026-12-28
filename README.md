@@ -16,11 +16,27 @@ I built two automated trading systems in MQL5 for MetaTrader 5. I use Python to 
 | [**Millenium**](reports/millenium.md) | Eight strategies across FX, equity indices and metals. How much did costs and the choice of test period change the result? | **+N$143,149** from N$120,000 in MT5, profit factor 1.86, 13.3% max drawdown. | It lost **N$8,152** in the later MT5 test, from October to December 2026. |
 | [**Centurion**](reports/centurion.md) | Four strategies across FX and equity indices. How often did a small balance double, how long did it take and what was left when it failed? | **62.7%** of 606 offline runs from N$500 doubled. | At 0.5 basis points of extra cost, **226 of 606** runs from N$500 missed the target. The median loss on those runs was **97.5%**. |
 
+## How I tested them
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/process-dark.png">
+  <img src="assets/process.png" width="100%" alt="Four steps: Python prepares price data, C++ runs simulations, MQL5 builds the system and MT5 verifies it. Differences found in MT5 go back into the simulation.">
+</picture>
+
 ## What I checked
 
 - **Data and costs.** I compared the offline estimates with MT5, tested additional trading costs and kept the weaker periods in the reports.
 - **Order handling.** Both systems default to demo trading, check the account, require a protective stop on each order and guard against duplicate orders.
 - **Restarts.** A separate code review flagged problems with saved state. I changed how the systems recover after a restart and retested them.
+
+## What I learned along the way
+
+Before settling on these two, I built several other versions and retired them.
+
+- **Concentration hides weakness.** An earlier portfolio earned 83% of its profit from one asset class. Once I added a small extra cost, the rest of it lost money. Millenium spreads that risk across eight strategies.
+- **One metric can mislead.** Tuning a short-term version for the highest median made the typical result look better, while the share of runs that lost more than half the balance rose from 1 in 53 to 12 in 53.
+- **Fast growth came with deep falls.** A continuous compounding version had a typical largest fall of 82% within a year in simulation. I kept that level of risk out of the long-running portfolio.
+- **Ambitious targets fail often.** An earlier target system aimed for more than three times the starting balance and succeeded in about one run in three. Centurion aims for double.
 
 [Methods and data sources](METHODOLOGY.md) · [Monthly balances](data/millenium-monthly.csv) · [Annual target counts](data/centurion-annual.csv)
 

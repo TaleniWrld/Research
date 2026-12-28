@@ -26,7 +26,7 @@ The public tables contain aggregates. The source code, raw reports and individua
 
 ## Limits
 
-I used some of the history to choose strategies. Even the out-of-sample checks have limits, which I describe in the reports. MT5 used one-minute price bars without execution delays. The Centurion offline simulation omits margin calls and forced liquidations. Added costs cannot capture every difference between a simulation and live execution.
+I used some of the history to choose strategies. Even the out-of-sample checks have limits, which I describe in the reports. The main MT5 tests used one-minute price bars without execution delays. A smaller check on 2026 data used recorded ticks and a 200 ms delay. The Centurion offline simulation omits margin calls and forced liquidations. Added costs cannot capture every difference between a simulation and live execution.
 
 The code review covered the trading logic and order handling. It was not an audit of returns.
 

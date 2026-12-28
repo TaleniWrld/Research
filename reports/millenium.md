@@ -56,6 +56,19 @@ I used both selection windows to choose the final strategies. Offline drawdown u
 
 **October–December 2026.** I had seen this window once with an earlier version. Index history was incomplete at the start, and minimum order sizes prevented some trades. The portfolio lost money even before I added any extra cost.
 
+## How sensitive it was to execution
+
+I reran six of the eight strategies on recorded tick data with a 200 ms delay on each order. Tick history was unavailable for the other two.
+
+| Window | One-minute bars | Real ticks + 200 ms |
+| --- | ---: | ---: |
+| 5 Jan–1 Apr 2026 | +N$11,378 | +N$11,535 |
+| 1 Apr–15 Jul 2026 | +N$4,986 | +N$4,950 |
+| 12 Oct–24 Dec 2026 | +N$3,134 | +N$2,988 |
+| **Total** | **+N$19,498** | **+N$19,474** |
+
+The more realistic fills changed the total by N$24. These figures leave out two strategies, including the one behind most of the forward-test loss, so they only show how execution affected the remaining six.
+
 Source · MT5 Strategy Tester summaries, daily closed balances and offline validation summaries. [Read the methodology](../METHODOLOGY.md).
 
 *Historical simulations only. This is not financial advice.*
