@@ -4,7 +4,7 @@
 
 Centurion runs four strategies across FX and equity indices. It tries to double a small balance, then stops. The system has no deadline. Each simulation can only run as far as its historical data allows. The default risk budgets range from 45% to 75% of the balance per trade. A minimum order can raise planned risk to 95%.
 
-The figures below come from earlier simulations and tester runs. They do not verify Centurion 2.25 or its [restart behavior](../METHODOLOGY.md#restarts-and-exits).
+The figures below come from earlier simulations and tester runs. They do not verify the current Centurion build or its [restart behavior](../METHODOLOGY.md#restarts-and-exits).
 
 **The cost of missing the target was high.** Of 606 offline runs starting with N$500 at 0.5 basis points of extra cost, 380 reached N$1,000. The other 226 finished with a median of **N$12.53**. That is a loss of about **97.5%**.
 

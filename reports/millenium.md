@@ -6,7 +6,7 @@ Millenium runs eight strategies across FX, equity indices and metals. I wanted t
 
 **The period I used to choose the strategies earned N$143,149 in MT5. The later MT5 test lost N$8,152.** The first result is optimistic because I used that history during development.
 
-The charts and tables come from earlier tests. They do not verify Millenium 1.26 or its [manage-only exits](../METHODOLOGY.md#restarts-and-exits).
+The charts and tables come from earlier tests. They do not verify the current Millenium build or its [manage-only exits](../METHODOLOGY.md#restarts-and-exits).
 
 ## What happened in MT5
 
@@ -58,7 +58,7 @@ I used both selection windows to choose the final strategies. Offline drawdown u
 
 **2018–2019.** I froze the final rules before this check. An earlier screen had included some of this history, so the holdout was only partly unseen. With the extra basis point, net profit fell to **N$6,658** and drawdown rose to **15.1%**.
 
-**October–December 2026.** I had seen this window once with an earlier version. Index history was incomplete at the start, and minimum order sizes prevented some trades. The portfolio lost money even before I added any extra cost.
+**October–December 2026.** I had seen this window once with an earlier build. Index history was incomplete at the start, and minimum order sizes prevented some trades. The portfolio lost money even before I added any extra cost.
 
 ## How sensitive it was to execution
 

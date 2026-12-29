@@ -14,7 +14,7 @@ For example, Millenium's offline simulation estimated **N$170,496** in net profi
 | Offline validation summaries | Millenium's selection periods and earlier holdout | The [period table](reports/millenium.md#what-changed-outside-the-main-period) labels which data influenced selection. |
 | C++ simulation run summaries | Centurion's target counts, elapsed days and balances at the end of each run | Divide the hits in each [annual row](data/centurion-annual.csv) by that year's starts. For the overall rate, sum hits and starts separately before dividing. |
 
-The public tables contain aggregates from earlier tests. The source code, raw reports and individual trades stay private, so readers can check the arithmetic but cannot rerun the systems from this repository. The results do not validate Millenium 1.26 or Centurion 2.25.
+The public tables contain aggregates from earlier tests. The source code, raw reports and individual trades stay private, so readers can check the arithmetic but cannot rerun the systems from this repository. The results do not validate the current releases.
 
 ## Restarts and exits
 
