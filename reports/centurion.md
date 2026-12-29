@@ -2,7 +2,9 @@
 
 # Centurion
 
-Centurion runs four strategies across FX and equity indices. It tries to double a small balance, then stops. The system has no deadline. Each simulation can only run as far as its historical data allows.
+Centurion runs four strategies across FX and equity indices. It tries to double a small balance, then stops. The system has no deadline. Each simulation can only run as far as its historical data allows. The default risk budgets range from 45% to 75% of the balance per trade. A minimum order can raise planned risk to 95%.
+
+The figures below come from earlier simulations and tester runs. They do not verify Centurion 2.25 or its [restart behavior](../METHODOLOGY.md#restarts-and-exits).
 
 **The cost of missing the target was high.** Of 606 offline runs starting with N$500 at 0.5 basis points of extra cost, 380 reached N$1,000. The other 226 finished with a median of **N$12.53**. That is a loss of about **97.5%**.
 
@@ -30,6 +32,8 @@ The higher cost produced 22 fewer hits. Its shorter median describes a smaller g
 </picture>
 
 In 2018, 35 of 44 starts reached the target under both cost assumptions. In the partial 2026 sample, only 7 of 20 did. The last start was 17 May 2026. The windows overlap, so consecutive starts often share market history.
+
+Higher costs can occasionally turn a miss into a hit. Lot rounding can change the size of the next trade and the path of the run. In 2022, 32 of 43 N$500 starts hit the target at +0.5 bp and 35 of 43 at +1 bp. Four misses became hits and one hit became a miss.
 
 [Check the annual counts](../data/centurion-annual.csv)
 

@@ -6,6 +6,8 @@ Millenium runs eight strategies across FX, equity indices and metals. I wanted t
 
 **The period I used to choose the strategies earned N$143,149 in MT5. The later MT5 test lost N$8,152.** The first result is optimistic because I used that history during development.
 
+The charts and tables come from earlier tests. They do not verify Millenium 1.26 or its [manage-only exits](../METHODOLOGY.md#restarts-and-exits).
+
 ## What happened in MT5
 
 The main test started on 1 July 2024 with N$120,000. The tester's end date was 15 July 2026, so the last day included was 14 July.
@@ -22,6 +24,8 @@ The main test started on 1 July 2024 with N$120,000. The tester's end date was 1
 | Maximum equity drawdown | 13.29% |
 | Winning trades | 502 of 871 (57.6%) |
 | Worst month | July 2024 (−N$7,121) |
+
+I counted 502 of 871 trades as wins because their net profit after swap, commission and fees was above zero. The MT5 summary counts 504 wins, including two break-even trades.
 
 The chart tracks closed trades. The drawdown includes open positions, so the curve alone understates the risk.
 

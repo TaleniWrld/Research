@@ -1,6 +1,6 @@
 # Millenium and Centurion
 
-I built two automated trading systems in MQL5 for MetaTrader 5. I use Python to prepare the data, C++ to run simulations and the MT5 Strategy Tester to check what the finished systems actually do.
+I built two automated trading systems in MQL5 for MetaTrader 5. I used Python to prepare the data, C++ to run simulations and the MT5 Strategy Tester to check earlier versions.
 
 [View Weyulu](https://github.com/TaleniWrld) · Data analyst and automation builder · Windhoek, Namibia
 
@@ -10,6 +10,8 @@ I built two automated trading systems in MQL5 for MetaTrader 5. I use Python to 
 </picture>
 
 ## Backtest reports
+
+The charts and tables come from earlier tests. They do not verify the current releases, Millenium 1.26 and Centurion 2.25.
 
 | System | What I tested | Main result | Where it struggled |
 | --- | --- | --- | --- |
@@ -26,8 +28,9 @@ I built two automated trading systems in MQL5 for MetaTrader 5. I use Python to 
 ## What I checked
 
 - **Data and costs.** I compared the offline estimates with MT5, tested additional trading costs and kept the weaker periods in the reports.
-- **Order handling.** Both systems default to demo trading, check the account, require a protective stop on each order and guard against duplicate orders.
-- **Restarts.** A separate code review flagged problems with saved state. I changed how the systems recover after a restart and retested them.
+- **Order handling.** Both systems require a protective stop and guard against duplicate orders. On a chart, they require a matching account login and currency. Both default to `AllowReal=false`, which blocks new real-account entries. They can still manage exits on existing positions when trading permissions allow.
+- **Risk.** Centurion’s default strategies budget 45% to 75% of the balance per trade. A minimum order can raise planned risk to 95%.
+- **Restarts.** After Centurion has traded, moving to another terminal requires restoring its saved run file. The [methods](METHODOLOGY.md#restarts-and-exits) explain how the systems handle blocked entries.
 
 ## What I learned along the way
 
