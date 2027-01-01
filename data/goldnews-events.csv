@@ -1,0 +1,9 @@
+expert,leverage,slippage_usd,trades,wins,mean_end_zar,median_end_zar,wins_since_2025,trades_since_2025
+CPI Follow,1:500,0.10,19,11,647.46,933.23,1,5
+CPI Follow,1:500,0.50,19,11,640.40,928.43,1,5
+CPI Follow,1:200,0.10,19,12,618.13,644.15,3,5
+CPI Follow,1:200,0.50,19,12,606.01,631.37,3,5
+NFP Reversal,1:500,0.10,14,7,534.86,526.50,2,3
+NFP Reversal,1:500,0.50,14,6,456.91,93.22,2,3
+NFP Reversal,1:200,0.10,14,8,524.89,596.60,2,3
+NFP Reversal,1:200,0.50,14,7,525.62,564.38,2,3
