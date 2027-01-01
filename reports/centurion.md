@@ -1,4 +1,4 @@
-[Overview](../README.md) / [Methods](../METHODOLOGY.md) / [Millenium](millenium.md) / [Gold News](gold-news.md)
+[Overview](../README.md) / [Methods](../METHODOLOGY.md) / [Millenium](millenium.md) / [Midas](midas.md)
 
 # Centurion
 

@@ -1,8 +1,8 @@
 [Overview](../README.md) / [Methods](../METHODOLOGY.md) / [Millenium](millenium.md) / [Centurion](centurion.md)
 
-# CPI Follow and NFP Reversal
+# Midas
 
-CPI Follow and NFP Reversal are two gold experts for MetaTrader 5. CPI Follow looks for a confirmed gold move after the monthly U.S. CPI release. NFP Reversal waits for gold to reverse after the monthly Employment Situation release. Each trade uses the whole deposit. The size is capped as if leverage were 1:500, even when the account offers more. A protective stop is set when the trade opens. After the trade is up 100%, the stop trails 15% behind the best gain and cannot fall below +50%. There is no profit cap. Any open trade closes 60 minutes after the release.
+Midas is the name for CPI Follow and NFP Reversal, two gold experts for MetaTrader 5. CPI Follow looks for a confirmed gold move after the monthly U.S. CPI release. NFP Reversal waits for gold to reverse after the monthly Employment Situation release. Each trade uses the whole deposit. The size is capped as if leverage were 1:500, even when the account offers more. A protective stop is set when the trade opens. After the trade is up 100%, the stop trails 15% behind the best gain and cannot fall below +50%. There is no profit cap. Any open trade closes 60 minutes after the release.
 
 **A fresh N$500 deposit finished up on 18 of 33 trades. The middle finish was N$930.79 and the average was N$599.69.** Those figures treat every trade as a new deposit. One N$500 account left running through the same trades had **N$7.76** after the first trade.
 
@@ -13,8 +13,8 @@ The entry rules were chosen on these same dates, and 33 trades is a small sample
 The main test sizes each trade from a new N$500 deposit at 1:500, with 10 cents of slippage each way. The first trade is 3 October 2014. The last is 10 November 2026.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/goldnews-ends-dark.png">
-  <img src="../assets/goldnews-ends.png" width="100%" alt="Thirty-three fresh N$500 deposits. Eighteen finished above N$500, mostly near a double. Fifteen finished below N$500, many of them close to zero.">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/midas-ends-dark.png">
+  <img src="../assets/midas-ends.png" width="100%" alt="Thirty-three fresh N$500 deposits. Eighteen finished above N$500, mostly near a double. Fifteen finished below N$500, many of them close to zero.">
 </picture>
 
 | Fresh N$500 deposit at 1:500 | Result |
@@ -31,7 +31,7 @@ The main test sizes each trade from a new N$500 deposit at 1:500, with 10 cents 
 
 The middle result looks close to a double because the winning trades clustered there. The average is lower because a stopped trade often left only a small remainder. Two of the 33 deposits finished at N$0.
 
-[Check the 33 ending balances](../data/goldnews-ends.csv)
+[Check the 33 ending balances](../data/midas-ends.csv)
 
 ## CPI and payrolls
 
@@ -44,7 +44,7 @@ CPI Follow took more of the trades and finished higher on average. NFP Reversal 
 
 From 2025 onward, 3 of 8 fresh N$500 trades finished up. The median finish in that later stretch was **N$111.03**. The average was N$461.55, lifted by a few larger wins.
 
-[Check the expert totals](../data/goldnews-events.csv)
+[Check the expert totals](../data/midas-events.csv)
 
 ## Other deposits and the 1:200 comparison
 
@@ -63,7 +63,7 @@ Paid in and got back again treat every trade as a separate deposit. They are not
 
 The experts also log a 1:200 comparison. That comparison never places an order. On a fresh N$500 deposit at 1:200, 20 of 33 trades finished up. The median finish was N$644.15 and the average was N$578.57. No trade in that 1:200 N$500 test finished at or below N$1. Smaller deposits skipped more signals: N$200 at 1:200 could take only 17 of 33.
 
-[Check the deposit table](../data/goldnews-deposits.csv)
+[Check the deposit table](../data/midas-deposits.csv)
 
 ## Extra slippage
 
